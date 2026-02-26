@@ -1,0 +1,46 @@
+.img-tamaño {
+    width: 260px;
+    height: 200px;
+}
+
+.button {
+    display: inline-block;
+    padding: 10px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+    margin: 10px 0;
+    transition: background-color 0.3s ease;
+}
+
+.intro-header {
+    background-color: #808080;
+    background: no-repeat center center;
+    background-attachment: scroll;
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+    background-size: cover;
+    -o-background-size: cover;
+    margin: 0; /* Ajuste el margen a 0 para asegurarte de que no haya espacios */
+    padding: 0; /* Ajuste el padding a 0 para asegurarte de que no haya espacios */
+    box-sizing: border-box;
+}
+.footer-mio {
+    background-color: #333333; /* Cambia esto al color que desees */
+    padding: 10px 0; /* Reduce el padding para hacerlo más pequeño */
+    color: #fff; /* Color del texto */
+    font-size: 14px; /* Tamaño del texto */
+}
+.table-mio{
+    font-family: inherit; /* Hereda el tipo de letra del elemento padre */
+    font-size: 0.875em;
+}
+.icon-mio {
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+}
